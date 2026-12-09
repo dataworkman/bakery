@@ -26,8 +26,8 @@ proxy:
   run:
     options:
       publish:
-        - "8090:80"
-        - "8443:443"
+        - "127.0.0.1:8090:80"
+        - "127.0.0.1:8443:443"
 
 # Where you keep your container images.
 registry:
